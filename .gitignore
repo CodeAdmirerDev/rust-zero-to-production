@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo.lock (keep for binaries/apps, ignore if library-only; uncomment if needed)
+# Cargo.lock
+
+# Env / OS / Editors
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
