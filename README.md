@@ -119,8 +119,8 @@ cargo --version
 cargo clippy --version
 
 # 3. Clone this repository
-git clone https://github.com/CodeAdmirerDev/Rust-overview.git
-cd Rust-overview
+git clone https://github.com/CodeAdmirerDev/rust-zero-to-production.git
+cd rust-zero-to-production
 
 # 4. Create a practice sandbox
 cargo new sandbox && cd sandbox
